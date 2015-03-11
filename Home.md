@@ -1,4 +1,4 @@
 Welcome to the grunt-usemin wiki!
 
-[Use cases]
-[Common errors]
+[[Use cases|use-cases]]
+[[Common errors|common-errors]]
